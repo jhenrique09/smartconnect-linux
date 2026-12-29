@@ -72,6 +72,9 @@ systemd user session; without one it only warns. It never runs `sudo`: at the en
 optional steps that need root (the firewall, `vkms`, `v4l2loopback`, `wvkbd`). `--dry-run` shows
 what it would do. See [Installation](docs/installation.md#packaginginstallsh).
 
+On Fedora, `./build-rpm.sh` builds an RPM package instead; see
+[RPM package](docs/installation.md#rpm-package).
+
 1. **Pair.** Show a pairing QR on the PC: the device menu → **Pair new phone…** in the GTK app
    (**Smart Connect** in your application launcher), the QR button in the Noctalia panel, or
    `smartconnectd pair` and the QR it writes:
@@ -323,7 +326,7 @@ The action buttons need the stream host, which `smartconnectd` starts and superv
 | `smartconnect-gui` | `gui/` | GTK4/libadwaita app: a header device menu (current device · Pair new phone… · Preferences · Connect/Disconnect) over a Phone / Apps / Display / Files / Notifications view switcher. |
 | Noctalia plugin | `noctalia-plugin/smart-connect/` | Bar pill, control-center button, panel (mirror, Cross Control, phone-as-display, connect and phone-files tiles) and settings for Noctalia Shell, plus the IPC target `plugin:smart-connect`. |
 | Reply window | `desktop/reply.qml` | Quick-reply window. It is built into `smartconnectd` and run with Quickshell (`qs`). |
-| Packaging | `packaging/` | `install.sh`, `uninstall.sh`, the systemd user unit, the GTK app's launcher and icon, and an Arch `PKGBUILD`. |
+| Packaging | `packaging/` | `install.sh`, `uninstall.sh`, the systemd user unit, the GTK app's launcher and icon, an Arch `PKGBUILD` and an RPM spec (built with `build-rpm.sh`). |
 
 </details>
 

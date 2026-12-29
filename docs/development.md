@@ -55,7 +55,8 @@ smartconnect-linux/
 ├── desktop/              reply.qml (embedded into the daemon); mirror_prototype.py (old Python
 │                         prototype of the viewer, superseded by mirror/)
 ├── packaging/            install.sh, uninstall.sh, systemd user unit, launcher + icon,
-│                         arch/PKGBUILD
+│                         arch/PKGBUILD, rpm/ (spec), appimage/
+├── build-rpm.sh          builds the RPM packages into dist/
 ├── docs/                 user and developer documentation; docs/protocol/ = wire protocol
 ├── .notes/               design log: what / how / why for each change (index.md)
 └── CLAUDE.md             the project rules (documentation + privacy), also for coding agents
