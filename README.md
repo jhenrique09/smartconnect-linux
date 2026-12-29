@@ -188,6 +188,7 @@ Noctalia Shell on Arch Linux. Other phones, app versions and desktops may behave
 | Feature | Status | Notes |
 |---|---|---|
 | GTK app tray icon and background running | 🟡 | A StatusNotifierItem whose icon tracks the connection state, with Show/Hide, Connect, Disconnect and Quit. Closing the window hides it to the tray; Quit also stops the daemon. Opening the app starts the daemon; *Start at login* runs it hidden at login. Needs a system-tray host (the Noctalia/Quickshell bar provides one). |
+| Translations | 🟡 | English and Brazilian Portuguese, by the system language: GTK app, notifications, window titles and the Noctalia plugin. Not yet tried in Noctalia. [How to add a language](docs/development.md#translations). |
 
 </details>
 
