@@ -1069,7 +1069,8 @@ once:
 
 - **GTK app:** drop files anywhere on the window, or *Files → Send and receive → Choose files…*.
   *Received files → Open* opens the folder the phone's files arrive in.
-- **GNOME Files:** select files, right-click → *Scripts → Send to phone*.
+- **GNOME Files:** select files, right-click → *Scripts → Send to phone* (*Enviar para o celular* when
+  installed under a Portuguese locale).
 - **Dolphin:** right-click → *Send to phone*.
 - **Any file manager:** *Open With → Send to phone* (installed as a hidden application).
 - **Terminal:** `smartconnectd send FILE…` (`--notify` also reports the outcome as a desktop
