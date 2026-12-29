@@ -2961,6 +2961,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "smartconnect-i18n"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+]
+
+[[package]]
 name = "smartconnect-linux"
 version = "0.1.0"
 dependencies = [
