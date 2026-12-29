@@ -2959,6 +2959,7 @@ dependencies = [
  "libc",
  "serde",
  "serde_json",
+ "smartconnect-i18n",
 ]
 
 [[package]]
