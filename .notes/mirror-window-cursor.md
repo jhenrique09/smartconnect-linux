@@ -25,4 +25,5 @@ The theme is read when the viewer starts: after changing the cursor theme or siz
 
 ## Verified / not verified
 Under Xvfb, reading the displayed cursor back with XFixes: the 16x16 "X" before, the 24x24 arrow after, with and without
-`Xcursor.theme` set. A unit test sets it on a real X11 window. Not yet looked at on Treeland with a phone stream.
+`Xcursor.theme` set. A unit test sets it on a real X11 window. On Treeland with a phone stream the pointer is the arrow.
+Not looked at on GNOME, KDE and the other desktops, which now also get the arrow set on the window.
