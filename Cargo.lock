@@ -3012,6 +3012,7 @@ dependencies = [
  "gstreamer-webrtc",
  "png",
  "serde_json",
+ "smartconnect-i18n",
  "smartconnect-rtc",
  "x11rb",
 ]
