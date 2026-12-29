@@ -2989,6 +2989,7 @@ dependencies = [
  "serde_json",
  "sha2 0.11.1",
  "smartconnect-fex",
+ "smartconnect-i18n",
  "tokio",
  "tokio-rustls",
  "tokio-tungstenite",
